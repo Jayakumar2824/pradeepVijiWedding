@@ -1,0 +1,125 @@
+.coupleSection{
+
+text-align:center;
+
+padding-top:80px;
+
+}
+
+.photoFrame{
+
+width:280px;
+
+height:280px;
+
+margin:auto;
+
+border-radius:50%;
+
+overflow:hidden;
+
+border:8px solid #D4AF37;
+
+box-shadow:0 0 35px rgba(212,175,55,.45), 0 0 0 12px rgba(255, 215, 0, 0.12);
+
+background:linear-gradient(135deg, rgba(255,255,255,0.1), rgba(212,175,55,0.15));
+
+}
+
+.photoFrame img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+filter:saturate(1.1) contrast(1.05);
+
+}
+
+.goldName{
+
+font-family:'Cinzel',serif;
+
+font-size:48px;
+
+margin-top:30px;
+
+background:linear-gradient(
+90deg,
+#F9E7A0,
+#FFD700,
+#F9E7A0,
+#C89B2C
+);
+
+background-size:300%;
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+animation:goldMove 4s linear infinite;
+
+text-shadow:0 8px 24px rgba(212,175,55,0.18);
+
+}
+
+@keyframes goldMove{
+
+0%{
+
+background-position:0%;
+
+}
+
+100%{
+
+background-position:300%;
+
+}
+
+}
+
+.heartIcon{
+
+font-size:38px;
+
+margin:18px 0;
+
+filter: drop-shadow(0 0 12px rgba(255, 215, 0, 0.4));
+
+}
+
+.coupleText{
+
+max-width:700px;
+
+margin:30px auto;
+
+line-height:1.8;
+
+padding:0 20px;
+
+color:rgba(249,242,223,0.95);
+
+}
+
+@media(max-width:768px){
+
+.photoFrame{
+
+width:210px;
+
+height:210px;
+
+}
+
+.goldName{
+
+font-size:34px;
+
+}
+
+}

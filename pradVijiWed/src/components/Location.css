@@ -1,0 +1,37 @@
+.locationCard{
+
+max-width:500px;
+
+margin:auto;
+
+padding:40px;
+
+text-align:center;
+
+background:rgba(255,255,255,.08);
+
+border-radius:20px;
+
+border:1px solid gold;
+
+}
+
+.locationCard svg{
+
+color:#FFD54F;
+
+margin-bottom:20px;
+
+}
+
+.locationCard h2{
+
+margin-bottom:10px;
+
+}
+
+.locationCard p{
+
+margin-bottom:25px;
+
+}

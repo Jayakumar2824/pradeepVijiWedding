@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --ivory: #f8f1df;
+  --gold: #d4af37;
+  --gold-soft: #f4d77a;
+  --shadow: rgba(0, 0, 0, 0.35);
+  --glass: rgba(255, 255, 255, 0.08);
+  --line: rgba(255, 255, 255, 0.18);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.22), rgba(0,0,0,0.48)),
+    url('/temple-bg.jpg') center/cover no-repeat fixed;
+  color: var(--ivory);
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(255, 227, 147, 0.12), transparent 24%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(255,255,255,0.015),
+    rgba(255,255,255,0.015) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+  z-index: 0;
+}
+
+.app {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: rgba(18, 12, 18, 0.12);
+  z-index: 1;
+}
+
+section {
+  position: relative;
+  padding: 70px 20px;
+  animation: revealUp 0.9s ease both;
+}
+
+.title {
+  font-family: 'Cinzel', serif;
+  font-size: 42px;
+  text-align: center;
+  color: #f3df9b;
+  margin-bottom: 40px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 6px 20px rgba(0,0,0,0.35);
+  position: relative;
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 140px;
+  height: 2px;
+  margin: 14px auto 0;
+  background: linear-gradient(90deg, transparent, rgba(243,223,155,0.9), transparent);
+}
+
+.card {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+  box-shadow: 0 16px 38px rgba(0,0,0,0.18);
+  padding: 30px;
+  border-radius: 22px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 44px rgba(0,0,0,0.22);
+  border-color: rgba(243, 223, 155, 0.5);
+}
+
+.gold-btn {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(255,255,255,0.25), rgba(212,175,55,0.72));
+  color: #1b120b;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+.gold-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.45) 50%, transparent 100%);
+  transform: translateX(-120%);
+  transition: transform 0.7s ease;
+}
+
+.gold-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.22);
+}
+
+.gold-btn:hover::before {
+  transform: translateX(120%);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+@keyframes revealUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width:768px){
+  .title {
+    font-size: 30px;
+  }
+
+  section {
+    padding: 50px 18px;
+  }
+}
