@@ -13,10 +13,12 @@ export default function Footer() {
         special day with you.
       </p>
 
-      <h3>
-        Pradeep Kumar ❤️ Vijayalakshmi
-      </h3>
 
+      <h3>Pradeep Kumar</h3>
+      <h3>
+        ❤️
+      </h3>
+      <h3>Vijayalakshmi</h3>
       <small>
         Reception - 16 September 2026
         <br />
