@@ -3,7 +3,7 @@ import "./Gallery.css";
 const images = [
   "/wed_5.JPG",
   "/wed_1.JPG",
-  "/wed_3.JPG",
+  "/wed_6.jpeg",
   "/wed_4.JPG"
 ];
 
